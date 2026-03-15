@@ -4,10 +4,10 @@ import {Reveal} from "./Reveal";
 import {Card} from "./ui/card";
 
 const categoryLabels: Record<keyof typeof contentHu.devstack.categories, string> = {
-  languages: "Languages",
+  languages: "Nyelvek",
   frontend: "Frontend",
-  infra: "Infrastructure",
-  specialty: "Specialty"
+  infra: "Infrastruktúra",
+  specialty: "Kivitelezési területek"
 };
 
 export function DevStack() {

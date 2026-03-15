@@ -67,12 +67,17 @@ export const contentHu = {
     ]
   },
   devstack: {
-    title: "Sironic Stack v1.0.4",
+    title: "Technológiai alapok",
     categories: {
-      languages: ["TypeScript", "Python", "Node.js"],
-      frontend: ["React", "Next.js", "Tailwind"],
-      infra: ["Linux", "Docker", "Networking"],
-      specialty: ["QA Automation", "IoT", "Software Testing"]
+      languages: ["TypeScript", "Python", "Node.js", "C++", "C#"],
+      frontend: ["React", "Next.js", "Tailwind CSS", "Blazor"],
+      infra: ["Ubiquiti UniFi", "ASUS", "Windows Server", "TP-Link"],
+      specialty: [
+        "IP kamerarendszerek telepítése",
+        "Riasztó- és beléptető rendszerek szerelése",
+        "Villanyszerelési kivitelezés és bővítés",
+        "Gyengeáramú rendszerek integrációja"
+      ]
     }
   },
   contact: {
